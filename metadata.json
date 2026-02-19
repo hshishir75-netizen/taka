@@ -1,0 +1,5 @@
+{
+  "name": "ZenMoney AI",
+  "description": "A sophisticated financial tracker with AI-powered transaction categorization, credit/debit column management, and real-time balance visualization.",
+  "requestFramePermissions": []
+}
